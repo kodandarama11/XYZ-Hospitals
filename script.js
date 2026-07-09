@@ -1,0 +1,1 @@
+const ids=["name","dob","bg","all","cond","med","sur","notes"];window.onload=()=>ids.forEach(i=>{let v=localStorage.getItem(i);if(v)document.getElementById(i).value=v});function save(){ids.forEach(i=>localStorage.setItem(i,document.getElementById(i).value));alert("Saved locally.");}
